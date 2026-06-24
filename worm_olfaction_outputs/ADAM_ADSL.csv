@@ -1,0 +1,481 @@
+STUDYID,DOMAIN,USUBJID,SPECIES,NEURONS,STRAIN,SEX,AGEGR1,SITEID,BATCHID,ARM,SAFFL,EFFFL,STRAIN_CLASS
+WORM-OLF-001,DM,WORM-0001,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0002,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0003,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0004,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0005,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0006,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0007,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0008,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0009,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0010,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0011,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0012,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0013,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0014,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0015,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0016,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0017,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0018,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0019,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0020,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0021,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0022,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-02,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0023,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0024,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0025,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0026,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0027,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0028,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0029,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-06,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0030,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0031,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0032,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0033,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0034,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0035,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0036,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0037,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0038,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0039,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0040,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-05,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0041,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0042,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-01,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0043,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0044,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0045,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0046,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0047,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0048,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0049,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0050,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0051,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0052,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0053,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0054,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0055,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0056,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-02,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0057,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0058,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0059,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0060,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0061,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0062,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0063,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0064,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0065,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0066,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0067,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0068,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0069,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0070,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0071,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0072,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0073,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0074,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0075,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0076,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-01,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0077,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0078,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0079,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0080,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0081,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0082,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0083,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0084,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0085,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0086,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0087,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0088,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0089,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0090,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0091,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0092,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0093,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-04,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0094,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0095,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0096,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0097,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0098,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0099,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0100,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0101,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-06,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0102,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0103,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0104,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0105,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0106,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0107,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-06,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0108,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0109,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0110,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0111,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0112,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-07,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0113,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0114,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0115,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0116,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0117,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0118,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0119,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0120,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0121,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0122,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0123,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0124,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0125,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0126,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0127,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0128,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0129,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0130,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0131,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0132,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0133,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0134,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0135,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0136,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0137,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0138,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0139,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0140,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0141,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0142,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0143,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0144,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0145,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0146,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0147,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0148,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0149,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0150,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0151,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0152,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0153,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0154,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0155,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0156,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0157,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0158,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0159,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0160,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0161,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0162,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0163,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0164,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-05,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0165,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0166,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0167,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0168,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0169,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0170,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0171,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0172,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0173,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0174,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0175,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0176,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0177,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0178,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0179,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-01,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0180,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0181,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0182,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0183,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0184,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0185,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0186,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0187,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0188,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0189,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0190,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0191,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-03,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0192,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0193,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0194,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0195,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0196,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0197,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0198,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0199,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0200,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0201,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0202,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0203,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0204,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0205,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0206,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-02,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0207,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0208,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0209,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0210,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0211,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0212,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0213,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0214,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0215,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0216,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0217,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0218,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0219,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0220,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-04,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0221,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0222,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0223,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0224,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0225,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0226,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0227,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0228,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0229,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0230,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-06,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0231,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0232,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-03,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0233,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0234,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0235,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0236,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0237,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0238,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0239,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0240,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0241,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0242,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0243,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0244,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0245,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0246,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-02,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0247,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0248,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0249,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0250,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0251,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0252,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0253,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0254,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0255,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0256,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0257,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0258,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0259,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0260,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0261,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0262,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0263,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0264,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0265,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0266,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0267,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0268,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0269,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0270,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0271,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-05,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0272,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0273,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0274,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0275,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0276,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0277,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0278,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0279,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0280,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-02,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0281,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0282,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0283,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0284,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0285,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0286,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0287,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-04,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0288,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0289,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0290,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-04,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0291,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0292,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0293,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0294,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0295,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0296,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0297,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-07,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0298,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0299,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0300,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0301,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0302,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-02,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0303,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-04,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0304,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0305,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0306,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0307,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0308,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0309,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0310,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0311,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-05,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0312,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-06,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0313,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0314,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0315,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0316,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0317,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0318,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0319,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0320,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0321,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0322,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0323,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0324,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0325,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0326,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0327,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0328,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0329,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0330,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0331,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0332,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0333,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0334,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0335,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0336,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0337,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0338,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0339,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0340,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0341,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0342,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0343,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0344,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0345,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0346,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0347,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0348,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0349,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0350,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0351,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0352,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0353,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0354,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0355,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0356,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0357,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0358,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0359,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0360,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0361,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0362,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0363,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-02,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0364,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0365,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0366,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0367,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0368,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0369,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0370,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0371,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0372,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-06,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0373,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0374,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0375,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0376,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-01,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0377,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0378,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0379,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0380,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0381,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0382,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0383,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0384,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0385,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0386,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0387,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0388,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0389,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0390,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0391,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-04,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0392,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0393,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0394,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0395,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0396,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0397,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-05,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0398,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0399,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0400,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0401,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0402,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0403,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0404,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0405,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0406,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0407,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0408,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0409,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0410,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0411,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-03,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0412,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0413,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0414,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0415,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0416,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0417,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-06,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0418,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0419,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0420,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0421,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0422,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-07,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0423,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0424,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0425,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-08,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0426,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0427,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-06,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0428,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0429,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0430,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0431,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0432,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0433,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0434,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0435,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0436,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0437,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0438,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0439,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-02,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0440,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0441,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0442,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0443,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0444,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0445,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0446,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0447,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0448,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0449,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0450,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-01,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0451,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0452,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0453,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0454,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0455,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-03,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0456,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0457,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-07,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0458,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-08,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0459,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0460,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-07,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0461,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0462,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0463,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0464,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-04,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0465,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-06,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0466,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0467,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0468,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D3_mid_adult,Lab_B_eNose,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0469,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-05,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0470,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-01,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0471,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-02,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0472,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D3_mid_adult,Lab_A_GC_MS,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0473,Caenorhabditis elegans,302,awc_function_reduced,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-08,awc_function_reduced,Y,Y,Neuron perturbation
+WORM-OLF-001,DM,WORM-0474,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-04,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0475,Caenorhabditis elegans,302,stress_reporter,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-05,stress_reporter,Y,Y,Reporter strain
+WORM-OLF-001,DM,WORM-0476,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_B_eNose,BATCH-08,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0477,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D5_aged_adult,Lab_A_GC_MS,BATCH-03,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0478,Caenorhabditis elegans,302,odr10_reduced,hermaphrodite,D1_young_adult,Lab_A_GC_MS,BATCH-05,odr10_reduced,Y,Y,Receptor perturbation
+WORM-OLF-001,DM,WORM-0479,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D1_young_adult,Lab_C_hybrid,BATCH-07,N2_wildtype,Y,Y,Reference
+WORM-OLF-001,DM,WORM-0480,Caenorhabditis elegans,302,N2_wildtype,hermaphrodite,D5_aged_adult,Lab_B_eNose,BATCH-01,N2_wildtype,Y,Y,Reference

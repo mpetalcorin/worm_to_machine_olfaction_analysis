@@ -1,0 +1,44 @@
+STRAIN_CLASS,AGEGR1,BACT_HIST,N
+Reference,D1_young_adult,OP50_standard,77
+Reference,D3_mid_adult,OP50_standard,37
+Neuron perturbation,D1_young_adult,OP50_standard,28
+Reference,D1_young_adult,pathogen_exposed,28
+Reference,D5_aged_adult,OP50_standard,22
+Reporter strain,D1_young_adult,OP50_standard,21
+Receptor perturbation,D1_young_adult,OP50_standard,17
+Reference,D1_young_adult,lactobacillus_context,17
+Reference,D1_young_adult,food_deprived,15
+Receptor perturbation,D3_mid_adult,OP50_standard,13
+Reference,D5_aged_adult,food_deprived,12
+Reference,D3_mid_adult,pathogen_exposed,12
+Receptor perturbation,D1_young_adult,lactobacillus_context,11
+Receptor perturbation,D1_young_adult,food_deprived,10
+Reference,D5_aged_adult,lactobacillus_context,10
+Reference,D5_aged_adult,pathogen_exposed,10
+Receptor perturbation,D5_aged_adult,OP50_standard,9
+Reporter strain,D3_mid_adult,OP50_standard,9
+Reference,D3_mid_adult,food_deprived,9
+Reference,D3_mid_adult,lactobacillus_context,8
+Neuron perturbation,D5_aged_adult,OP50_standard,8
+Receptor perturbation,D1_young_adult,pathogen_exposed,8
+Receptor perturbation,D5_aged_adult,pathogen_exposed,8
+Reporter strain,D1_young_adult,food_deprived,8
+Neuron perturbation,D3_mid_adult,OP50_standard,7
+Reporter strain,D1_young_adult,pathogen_exposed,7
+Receptor perturbation,D5_aged_adult,food_deprived,7
+Neuron perturbation,D1_young_adult,food_deprived,6
+Neuron perturbation,D1_young_adult,lactobacillus_context,5
+Neuron perturbation,D1_young_adult,pathogen_exposed,5
+Reporter strain,D3_mid_adult,pathogen_exposed,4
+Neuron perturbation,D3_mid_adult,food_deprived,4
+Reporter strain,D1_young_adult,lactobacillus_context,4
+Neuron perturbation,D3_mid_adult,pathogen_exposed,3
+Neuron perturbation,D5_aged_adult,food_deprived,3
+Reporter strain,D5_aged_adult,lactobacillus_context,3
+Reporter strain,D5_aged_adult,OP50_standard,3
+Reporter strain,D5_aged_adult,food_deprived,3
+Reporter strain,D3_mid_adult,lactobacillus_context,3
+Receptor perturbation,D3_mid_adult,food_deprived,2
+Neuron perturbation,D5_aged_adult,pathogen_exposed,2
+Neuron perturbation,D3_mid_adult,lactobacillus_context,1
+Reporter strain,D3_mid_adult,food_deprived,1
