@@ -29,4 +29,4 @@ This project uses that principle to frame artificial olfaction as chemical decis
 
 ## Note
 
-All datasets are simulated for demonstration and technical discussion. They are benchmarked conceptually against PubMed-indexed *C. elegans* olfaction studies but are not experimental data.
+All datasets are simulated for demonstration and technical discussion. They are benchmarked conceptually against journal-indexed *C. elegans* olfaction studies but are not experimental data.
